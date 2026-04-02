@@ -4,8 +4,7 @@
 FLV is a container format that consist of a header and followed by a sequence of tags containing video, audio and metadata informations. The header tells the player - this is an FLV file , whether audio/video exist and contains version information. An FLV tag is a structured block of data that contains audio, video or metadata aong with timestamp indicating when it should be played.
 
 ### Video Tag and audio tag
-- Video tag contains arrayBuffer (binary data) that holds encoded fr- The `flv.js` function acts as demuxer , where it parses the flv header and extract the encoded frames to form two seperate piles of auido and video codec
-ames (typically - H.264) , which when decoded gets the video frame. 
+- Video tag contains arrayBuffer (binary data) that holds encoded frames (typically - H.264) , which when decoded gets the video frame.
 - Audio tag contains arrayBuffer that holds encoded frames (typically - AAC) , which when decoded get a block of PCM audio sample representing a short slice of sound.
 
 ## Understanding native <video> element
